@@ -1,0 +1,4 @@
+# Only used by GitHub Pages. The site is plain HTML, so nothing is built.
+# Files and folders starting with "_" (like _templates) are never published.
+exclude:
+  - README.md

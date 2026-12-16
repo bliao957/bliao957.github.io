@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact · Brian Liao</title>
+  <meta name="description" content="Get in touch with Brian Liao.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="wordmark" href="index.html">Brian Liao<span>.</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="blog/index.html">Blog</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h1>Let's talk.</h1>
+          <p class="lede">Have a question, an opportunity, or feedback on something I wrote? I'd love to hear from you.</p>
+          <p>Fill in the form and your email app will open with the message ready to send. Or email me directly at <a href="mailto:brianliao21@gmail.com">brianliao21@gmail.com</a>.</p>
+        </div>
+
+        <!--
+          The form sends nothing itself. It opens the visitor's own email app
+          with a message addressed to the email in data-to below.
+          To change where messages go, change data-to here and the address above.
+        -->
+        <form class="card" id="contact-form" data-to="brianliao21@gmail.com" novalidate>
+          <div class="form-row-2">
+            <div class="form-row">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="form-row">
+              <label for="email">Your email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="subject">Subject <span class="optional">(optional)</span></label>
+            <input id="subject" name="subject" type="text" maxlength="120">
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" maxlength="1500" required></textarea>
+            <p class="form-hint">Up to 1,500 characters. Some email apps can't open longer pre-written messages.</p>
+          </div>
+          <button class="button" type="submit">Open in my email app →</button>
+
+          <div class="form-note" id="form-note" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span data-year>2026</span> Brian Liao</p>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog/index.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/site.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
